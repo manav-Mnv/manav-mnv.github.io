@@ -1,4 +1,5 @@
-:HL["/_next/static/chunks/39iglkjm6b1e9.css","style"]
+:HL["/_next/static/chunks/40udqjs70du-m.css","style"]
 :HL["/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/thumbs/clinic-phone-540.webp","image",{"fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"YOJVDIB6kQjkv9g6c7CzR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vTL6RQp1yyM1dW3dbnBro","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
