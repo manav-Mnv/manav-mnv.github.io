@@ -2,4 +2,4 @@
 :HL["/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"clinic","s":[]},"h":131168,"c":"$Q2"}]]
-0:{"b":"fPWmu_hfEWpZtnRWFnkZm","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"YOJVDIB6kQjkv9g6c7CzR","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
