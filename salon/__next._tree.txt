@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/0y2oej2_g9ess.css","style"]
+:HL["/_next/static/chunks/34-vvk79oc21w.css","style"]
 :HL["/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/photos/salon-styling-600.webp","image",{"imageSrcSet":"/photos/salon-styling-600.webp 600w, /photos/salon-styling-1000.webp 1000w","imageSizes":"(min-width: 768px) 40vw, 100vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"salon","s":[]},"h":131168,"c":"$Q2"}]]
-0:{"b":"e84yAfNye0rpRroJc294g","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"CoaLTdU_qhc1ShDAQGBb1","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
